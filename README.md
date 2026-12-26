@@ -1,33 +1,42 @@
-## Student Management Portal – Full-Stack Web Application
-Student Portal is a web-based platform designed to allow students to securely create, manage, and update their personal and academic profiles. Built as a hands-on full-stack project, this application bridges client-side interfaces with server-side processing to demonstrate efficient data storage, retrieval, and management.
+# 🎓 Student Management Portal
 
-### 🚀 Key Features
-#### Secure Authentication: 
-Allows students to register and log in using unique credentials protected by password hashing and server-side validation.
-#### Profile Management: 
-Enables users to input personal/academic details, modify profile information, and upload required documents.
-#### Full CRUD Functionality: 
-Implements core Create, Read, Update, and Delete operations to handle student registration records efficiently.
-#### Responsive Design:
-Features a simple, intuitive, and user-friendly interface optimized across devices.
+A web portal for newly admitted students to sign up, log in, submit registration details and upload admission documents. Built with PHP, MySQL, HTML, CSS and JavaScript.
 
-### 🛠️ Tech Stack
-1.Frontend: HTML5, CSS3, JavaScript.
-2.Backend: PHP.
-3.Database: PHP MyAdmin.
+▶️ **[Watch the demo](https://drive.google.com/file/d/11jl0fGW2x6V-pZKMh_ribex7ytgaJ6Lp/view?usp=sharing)**
 
-### 💼 My Responsibilities
-#### As the full-stack developer for this project, I managed the entire development cycle:
--> Full-Stack Integration: Connected frontend registration forms seamlessly with the backend database for dynamic data handling.
--> Security Implementation: Integrated security protocols, including data validation and password hashing, to protect user information.
--> Database Management: Formulated the server-side logic required to process and store file uploads and profile modifications.
--> UI/UX Development: Designed and refined the user interface to ensure clear, simple, and intuitive navigation for students.
+## ✨ Features
 
-### ⚠️ Project Scope & Limitations
-Educational Focus: This project was developed as a learning environment to master essential full-stack web principles and is not intended for enterprise-level use.
+- **Sign-up and login:** Passwords are hashed with `password_hash()` and checked with `password_verify()`, using prepared statements.
+- **Student registration:** Collects contact and personal details and stores them in MySQL.
+- **Document upload:** Accepts a photo, ID, marksheet, birth certificate and income certificate, then lists the uploaded files.
+- **Profile form:** Lets students submit their name, email and password.
+- **Password reset (prototype):** Demonstrates a verification-code flow using PHP sessions.
 
-Basic Document Tracking: File management is designed for foundational learning and does not incorporate enterprise-grade document encryption or cloud storage pipelines.
+## 🛠️ Tech Stack
 
-### 🔗 Watch the demo here:
-https://drive.google.com/file/d/11jl0fGW2x6V-pZKMh_ribex7ytgaJ6Lp/view?usp=sharing
+| Layer | Technology |
+|---|---|
+| Frontend | HTML5, CSS3, JavaScript |
+| Backend | PHP |
+| Database | MySQL (managed with phpMyAdmin) |
+| Local server | XAMPP |
 
+## 👤 My Role
+
+I led a three-person team over a three-month project. I ran requirements meetings with faculty, planned the schedule and assigned front-end and documentation work.
+
+## 🚀 Run Locally
+
+1. Install [XAMPP](https://www.apachefriends.org/) and start Apache and MySQL.
+2. Clone this repository and copy the contents of `SOURCE CODE` into a folder inside `htdocs`.
+3. Create the required databases and tables in phpMyAdmin, matching the names used in the PHP files.
+4. Open `http://localhost/<your-folder>/signup.html`.
+
+## 🔭 Planned Improvements
+
+- Protect portal pages with login sessions
+- Update existing profiles instead of creating new records
+- Validate uploaded files on the server and store them securely
+- Email reset codes and save new passwords to the database
+
+> This is an academic project and is not intended for production use.
